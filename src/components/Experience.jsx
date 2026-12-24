@@ -8,7 +8,9 @@ export default function Experience() {
       <ul>
         {experience.map((e) => (
           <Entry key={e.when} side={e.when} title={e.role} at={e.at}>
-            <p>{e.text}</p>
+            <ul className="points">
+              {e.points.map((point) => <li key={point}>{point}</li>)}
+            </ul>
           </Entry>
         ))}
       </ul>

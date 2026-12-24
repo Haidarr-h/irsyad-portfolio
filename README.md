@@ -7,7 +7,7 @@ npm install
 npm run dev
 ```
 
-- `src/data.js`: projects, experience, certificates and contact links
+- `src/data.js`: experience, skills, certificates and contact links
 - `src/components/`: one component per section
 - `src/index.css`: styles, with the colours at the top (one accent)
 
