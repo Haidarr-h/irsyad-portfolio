@@ -2,79 +2,66 @@
 export const email = 'irsyadharits124@gmail.com'
 export const linkedin = 'https://www.linkedin.com/in/irsyadharits'
 
-export const squares = [
-  { id: 'hiring', label: 'Hiring' },
-  { id: 'payroll', label: 'Payroll' },
-  { id: 'fraud', label: 'Fraud cases' },
-  { id: 'structure', label: 'Structure' },
-  { id: 'procedures', label: 'Procedures' },
-  { id: 'interviews', label: 'Interviews' },
-  { id: 'appraisals', label: 'Appraisals' },
-  { id: 'assessment', label: 'Assessment' },
-]
-
 const pad = 'PT Personel Alih Daya Tbk'
 const somestory = 'Podcast Somestory'
 
 export const projects = [
   {
-    id: 'hiring',
-    title: 'Filling roles at high volume',
-    at: `${pad}, 2025`,
-    text: 'Partner companies needed people quickly and continuously. I sourced candidates on Pintarnya, Kitalulus, Facebook and Instagram, ran the first screening interviews, and recruited 5 to 8 people a day.',
-    figure: '90%',
-    caption: 'of partner company positions filled',
-    visual: 'people',
-    tone: 'blue',
-  },
-  {
     id: 'payroll',
-    figure: '200+',
-    title: 'People paid on time',
-    at: `${pad}, 2026`,
+    title: 'Payroll for 200+ people',
+    at: pad,
+    year: '2026',
     text: 'I process payroll for the active workforce. I also trace missing bank details and incomplete candidate records, so the database stays accurate.',
-    tone: 'yellow',
   },
   {
     id: 'fraud',
-    title: 'Investigating workplace fraud',
-    at: `${pad}, 2026`,
+    title: 'Workplace fraud investigations',
+    at: pad,
+    year: '2026',
     text: 'I investigate fraud cases through to resolution, and enforce disciplinary action where it is needed. The details of these cases stay confidential.',
   },
   {
+    id: 'hiring',
+    title: 'High-volume hiring',
+    at: pad,
+    year: '2025',
+    text: 'Filled 90% of partner company positions, recruiting 5 to 8 people a day. I sourced candidates on Pintarnya, Kitalulus, Facebook and Instagram, and ran the first screening interviews.',
+  },
+  {
     id: 'structure',
-    title: 'Reorganising a 14-division team',
-    at: `${somestory}, 2025`,
-    text: 'As Co-Chief of Human Capital I led a restructuring of the whole organisation to improve how work moved between teams and raise productivity. I also directed talent management, performance management, and training and development for its 33 members.',
-    caption: '14 divisions, one structure',
-    visual: 'org',
+    title: 'Restructuring a 14-division organisation',
+    at: somestory,
+    year: '2025',
+    text: 'I led a restructuring to improve how work moved between teams and raise productivity across all 14 divisions.',
   },
   {
     id: 'procedures',
-    figure: '90%',
-    title: 'Fewer administrative errors',
-    at: `${somestory}, 2025`,
-    text: 'I rewrote the core HR standard operating procedures and put them into use, which also improved compliance.',
+    title: 'Rewriting the core HR procedures',
+    at: somestory,
+    year: '2025',
+    text: 'I revised the standard operating procedures and put them into use. Compliance improved and administrative errors fell by 90%.',
   },
   {
     id: 'interviews',
-    figure: '13',
-    title: 'Interns onboarded in two weeks',
-    at: `${somestory}, 2024`,
+    title: 'Onboarding 13 interns in two weeks',
+    at: somestory,
+    year: '2024',
     text: 'I screened more than 30 CVs, held the interviews, and brought the new group in.',
   },
   {
     id: 'appraisals',
-    figure: '7',
-    title: 'Staff appraised every month',
-    at: `${somestory}, 2024`,
-    text: 'I led the performance management sub-division, developed the monthly appraisals and wrote the assessment reports for leadership.',
+    title: 'Monthly performance appraisals',
+    at: somestory,
+    year: '2024',
+    text: 'I led the performance management sub-division, developed monthly appraisals for 7 staff and wrote the assessment reports for leadership.',
   },
 ]
 
-export const tests = [
-  { label: 'Administer and score', names: ['DAP', 'BAUM', 'Wartegg'] },
-  { label: 'Score to standard norms', names: ['PAPI Kostick', 'EPPS', 'EIS', 'IST', 'APM'] },
+export const skills = [
+  { label: 'HR', text: 'End-to-end recruitment, high-volume hiring, payroll processing and administration, employee relations, conflict resolution' },
+  { label: 'Tests I administer and score', text: 'DAP, BAUM, Wartegg' },
+  { label: 'Tests I score', text: 'PAPI Kostick, EPPS, EIS, IST, APM' },
+  { label: 'Research', text: 'Observation reports, interview coding, data reduction' },
 ]
 
 export const experience = [
@@ -94,7 +81,7 @@ export const experience = [
     when: 'Jan to Jun 2025',
     role: 'Co-Chief Human Capital Intern',
     at: somestory,
-    text: "Ran the Human Capital programmes and kept the division's strategy in line with the company's vision and mission.",
+    text: "Directed talent management, performance management, and training and development for 33 members, and kept the division's strategy in line with the company's vision and mission.",
   },
   {
     when: 'Jul 2024 to Jan 2025',
@@ -102,23 +89,25 @@ export const experience = [
     at: somestory,
     text: 'Also handled employee relations, including warning letters and contract terminations, and the offboarding of 11 graduating interns.',
   },
-  {
-    when: 'Oct 2021 to Sep 2025',
-    role: 'Bachelor of Psychology',
-    at: 'Universitas Gunadarma',
-    text: 'Psychological assessment and qualitative research.',
-  },
 ]
+
+export const education = {
+  when: 'Oct 2021 to Sep 2025',
+  title: 'Universitas Gunadarma',
+  text: 'Bachelor of Psychology, GPA 3.81 out of 4.00',
+}
 
 export const certificates = [
   {
     title: 'HR Recruitment and Selection Senior Analyst',
-    text: 'BNSP professional certification, 2025',
+    when: '2025',
+    text: 'BNSP professional certification',
     url: 'https://drive.google.com/file/d/1RyXAsvdhfHZlzCYPbkFfsP1WovJ88N8V/view',
   },
   {
     title: 'HR Fundamentals',
-    text: 'Short class, 2024. SOP creation, candidate screening, training needs analysis and onboarding planning',
+    when: '2024',
+    text: 'Short class: SOP creation, candidate screening, training needs analysis and onboarding planning',
     url: 'https://drive.google.com/file/d/1JK5Q8EDpdjz_xAtUG0-32tyKwEMy2ZBt/view',
   },
 ]

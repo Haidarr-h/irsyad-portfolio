@@ -1,10 +1,10 @@
 import { useEffect } from 'react'
 import Header from './components/Header.jsx'
-import Hero from './components/Hero.jsx'
+import Intro from './components/Intro.jsx'
 import Work from './components/Work.jsx'
-import Assessment from './components/Assessment.jsx'
 import Experience from './components/Experience.jsx'
-import Contact from './components/Contact.jsx'
+import Background from './components/Background.jsx'
+import Footer from './components/Footer.jsx'
 
 export default function App() {
   // Sections don't exist yet when the browser first looks for the URL's #hash.
@@ -17,13 +17,13 @@ export default function App() {
     <>
       <a className="skip" href="#work">Skip to work</a>
       <Header />
-      <main id="top">
-        <Hero />
+      <main id="top" className="wrap">
+        <Intro />
         <Work />
-        <Assessment />
         <Experience />
+        <Background />
       </main>
-      <Contact />
+      <Footer />
     </>
   )
 }

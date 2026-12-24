@@ -1,31 +1,17 @@
-import { certificates, experience } from '../data.js'
+import Entry from './Entry.jsx'
+import { experience } from '../data.js'
 
 export default function Experience() {
   return (
-    <section className="band exp" id="experience">
+    <section id="experience">
       <h2>Experience</h2>
-      <ol>
+      <ul>
         {experience.map((e) => (
-          <li key={e.when}>
-            <p className="when">{e.when}</p>
-            <div>
-              <h3>{e.role}</h3>
-              <p className="at">{e.at}</p>
-            </div>
+          <Entry key={e.when} side={e.when} title={e.role} at={e.at}>
             <p>{e.text}</p>
-          </li>
+          </Entry>
         ))}
-      </ol>
-      <h2 className="certs">Certificates</h2>
-      <div className="cards">
-        {certificates.map((c) => (
-          <a key={c.url} href={c.url} target="_blank" rel="noopener">
-            <strong>{c.title}</strong>
-            <span>{c.text}</span>
-            <em>View certificate</em>
-          </a>
-        ))}
-      </div>
+      </ul>
     </section>
   )
 }
